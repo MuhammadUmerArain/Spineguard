@@ -4,7 +4,7 @@
 
 SpineGuard is a real-time browser posture & fatigue guardian that blasts a continuous highway truck air-horn (or your own custom voice roasts) until you actually sit back up. Powered by MediaPipe Face Landmarker and the Web Audio API—100% client-side, zero lag, and zero video ever leaves your browser.
 
-👉 **[Try It Live Now](https://muhammadumerarain.github.io/spineguard/)**
+👉 **[Try It Live Now](https://muhammadumerarain.github.io/Spineguard/)**
 
 ---
 
